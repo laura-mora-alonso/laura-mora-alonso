@@ -17,6 +17,19 @@ I previously worked as a web development intern in Malta through Erasmus+.
 - Award for Best Use of AI Tools at a sustainability and AI hackathon
 - Currently pursuing training towards Unity and Python certifications, and English for IT 1
 
+### Selected personal projects
+
+AI-assisted learning projects that explore different areas of software development. The public demos use fictional data.
+
+| Project | What it demonstrates | Try it |
+| --- | --- | --- |
+| [SmartTicket](https://github.com/laura-mora-alonso/smart-ticket) | FastAPI, SQLite, REST APIs and offline text classification | [Demo](https://laura-mora-alonso.github.io/portfolio/demos/smart-ticket/index.html) |
+| [RunTrack](https://github.com/laura-mora-alonso/runtrack) | Kotlin, Android and a responsive running journal | [Web demo](https://laura-mora-alonso.github.io/portfolio/demos/runtrack/index.html) |
+| [DataInsight](https://github.com/laura-mora-alonso/data-insight) | Python, SQL, interactive analytics and Power BI project source | [Demo](https://laura-mora-alonso.github.io/portfolio/demos/data-insight/index.html) |
+| [FlowAgent](https://github.com/laura-mora-alonso/flow-agent) | Request routing, human approval, audit trails and automation | [Demo](https://laura-mora-alonso.github.io/portfolio/demos/flow-agent/index.html) |
+
+Automated tests are included. External LLM integrations, Power BI Desktop rendering and device-level Android testing require separate validation.
+
 ### Connect
 [LinkedIn](https://www.linkedin.com/in/laura-mora-alonso-6a63323a7/) · [Personal portfolio](https://laura-mora-alonso.github.io/portfolio/)
 
