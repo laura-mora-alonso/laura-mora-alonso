@@ -18,6 +18,6 @@ I previously worked as a web development intern in Malta through Erasmus+.
 - Currently pursuing training towards Unity and Python certifications, and English for IT 1
 
 ### Connect
-[LinkedIn](https://www.linkedin.com/in/laura-mora-alonso-6a63323a7/) · [Portfolio repository](https://github.com/laura-mora-alonso/portfolio)
+[LinkedIn](https://www.linkedin.com/in/laura-mora-alonso-6a63323a7/) · [Personal portfolio](https://laura-mora-alonso.github.io/portfolio/)
 
 I enjoy building practical applications, learning new technologies and exploring how software and AI can solve real problems.
